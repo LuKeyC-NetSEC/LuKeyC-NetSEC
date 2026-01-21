@@ -5,7 +5,7 @@ You can click the Preview link to take a look at your changes.
 # 👋 Hi, I’m @LuKeyC-NetSEC!
 ## TryHackMe Badges
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-blue?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/r/user3671554)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-blue?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/r/3671554)
 
 <div style="display: flex; align-items: center;">
   <img src="https://github-readme-stats.vercel.app/api?username=LuKeyC-NetSEC" alt="LuKeyC-NetSEC's GitHub stats">
