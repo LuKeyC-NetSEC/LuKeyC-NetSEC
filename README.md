@@ -3,6 +3,8 @@ LuKeyC-NetSEC/LuKeyC-NetSEC is a ✨ special ✨ repository because its `README.
 You can click the Preview link to take a look at your changes.
 --->
 # 👋 Hi, I’m @LuKeyC-NetSEC!
+## TryHackMe Badges
+![TryHackMe Badges](https://tryhackme.com/api/v2/badges/public-profile?userPublicId=3671554)
 
 <div style="display: flex; align-items: center;">
   <img src="https://github-readme-stats.vercel.app/api?username=LuKeyC-NetSEC" alt="LuKeyC-NetSEC's GitHub stats">
